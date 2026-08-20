@@ -30,8 +30,8 @@ The automated tests and validators cover:
 Use the repository virtual environment on Windows:
 
 ```powershell
-git clone <repository-url>
-cd badmintion
+git clone https://github.com/yagnesh-3/badminton-score-validator.git
+cd badminton-score-validator
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pytest
