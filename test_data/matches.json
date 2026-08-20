@@ -1,0 +1,109 @@
+{
+  "valid_matches": [
+    {
+      "match_id": "M001",
+      "player1": "Player A",
+      "player2": "Player B",
+      "status": "Scheduled",
+      "score": null,
+      "games": []
+    },
+    {
+      "match_id": "M002",
+      "player1": "Player C",
+      "player2": "Player D",
+      "status": "Live",
+      "score": {
+        "player1": 15,
+        "player2": 12
+      },
+      "games": [
+        {
+          "player1": 1,
+          "player2": 0
+        }
+      ]
+    },
+    {
+      "match_id": "M003",
+      "player1": "Player E",
+      "player2": "Player F",
+      "status": "Completed",
+      "score": {
+        "player1": 21,
+        "player2": 18
+      },
+      "games": [
+        {
+          "player1": 21,
+          "player2": 18
+        },
+        {
+          "player1": 21,
+          "player2": 15
+        }
+      ]
+    }
+  ],
+  "invalid_matches": [
+    {
+      "match_id": "M004",
+      "player1": "Player G",
+      "player2": "Player H",
+      "status": "Completed",
+      "score": null,
+      "games": []
+    },
+    {
+      "match_id": "M005",
+      "player1": "Player I",
+      "player2": "Player J",
+      "status": "Completed",
+      "score": {
+        "player1": 21,
+        "player2": 20
+      },
+      "games": [
+        {
+          "player1": 21,
+          "player2": 20
+        }
+      ]
+    },
+    {
+      "match_id": "M006",
+      "player1": null,
+      "player2": "Player L",
+      "status": "Live",
+      "score": {
+        "player1": 10,
+        "player2": 8
+      },
+      "games": []
+    },
+    {
+      "match_id": "M007",
+      "player1": "Player M",
+      "player2": "Player M",
+      "status": "Scheduled",
+      "score": null,
+      "games": []
+    },
+    {
+      "match_id": "M008",
+      "player1": "Player N",
+      "player2": "Player O",
+      "status": "Completed",
+      "score": {
+        "player1": 31,
+        "player2": 20
+      },
+      "games": [
+        {
+          "player1": 31,
+          "player2": 20
+        }
+      ]
+    }
+  ]
+}

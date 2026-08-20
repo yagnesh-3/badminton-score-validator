@@ -1,0 +1,65 @@
+[
+  {
+    "match_id": "M101",
+    "player1": "Player A",
+    "player2": "Player B",
+    "status": "Completed",
+    "score": null,
+    "games": [],
+    "expected_error": "Completed match has no score"
+  },
+  {
+    "match_id": "M102",
+    "player1": "Player C",
+    "player2": "Player D",
+    "status": "Completed",
+    "score": {
+      "player1": 21,
+      "player2": 18
+    },
+    "games": [],
+    "expected_error": "Completed match has no game/set scores"
+  },
+  {
+    "match_id": "M103",
+    "player1": null,
+    "player2": "Player F",
+    "status": "Live",
+    "score": {
+      "player1": 10,
+      "player2": 8
+    },
+    "games": [],
+    "expected_error": "Missing Player 1 / Team 1 information"
+  },
+  {
+    "match_id": "M104",
+    "player1": "Player G",
+    "player2": null,
+    "status": "Live",
+    "score": {
+      "player1": 10,
+      "player2": 8
+    },
+    "games": [],
+    "expected_error": "Missing Player 2 / Team 2 information"
+  },
+  {
+    "match_id": "M105",
+    "player1": "Player H",
+    "player2": "Player H",
+    "status": "Scheduled",
+    "score": null,
+    "games": [],
+    "expected_error": "Player 1 / Team 1 and Player 2 / Team 2 cannot be the same"
+  },
+  {
+    "match_id": "M106",
+    "player1": "Player I",
+    "player2": "Player J",
+    "status": "Unknown",
+    "score": null,
+    "games": [],
+    "expected_error": "Invalid match status: Unknown"
+  }
+]
